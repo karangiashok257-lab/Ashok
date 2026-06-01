@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dream Sleep Eye Mask</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+        }
+
+        .product {
+            background-color: white;
+            width: 80%;
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 10px;
+        }
+
+        .price {
+            color: green;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .buy-btn {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .buy-btn:hover {
+            background-color: #218838;
+        }
+
+        ul {
+            text-align: left;
+            display: inline-block;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Dream Sleep Eye Mask</h1>
+    <p>Handmade Comfortable Sleeping Eye Mask</p>
+</header>
+
+<div class="product">
+
+    <img src="eye-mask.jpg" alt="Sleep Eye Mask">
+
+    <h2>Premium Handmade Sleep Eye Mask</h2>
+
+    <p class="price">₹199</p>
+
+    <h3>Product Specifications</h3>
+
+    <ul>
+        <li>Material: Soft Cotton Fabric</li>
+        <li>Color: Black</li>
+        <li>Size: Universal Fit</li>
+        <li>Weight: 30 grams</li>
+        <li>Washable: Yes</li>
+        <li>Light Blocking: 100%</li>
+        <li>Handmade Product</li>
+    </ul>
+
+    <h3>Benefits</h3>
+
+    <ul>
+        <li>Improves sleep quality</li>
+        <li>Blocks unwanted light</li>
+        <li>Comfortable elastic strap</li>
+        <li>Suitable for travel and home use</li>
+    </ul>
+
+    <button class="buy-btn">
+        Buy Now
+    </button>
+
+</div>
+
+<footer>
+    <p>Contact: +91 XXXXX XXXXX</p>
+    <p>Email: yourmail@example.com</p>
+</footer>
+
+</body>
+</html>
